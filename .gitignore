@@ -1,0 +1,13 @@
+# Large model weights & raw per-sample dumps (keep repo lightweight for GitHub)
+*.pt
+*.pth
+*_samples.csv
+*.zip
+
+# Datasets & caches
+data/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.venv/
